@@ -953,6 +953,11 @@ body.lb-open { overflow: hidden; }
 .lb-nav { top: 50%; transform: translateY(-50%); width: 48px; height: 64px; font-size: 24px; }
 .lb-prev { left: 12px; }
 .lb-next { right: 12px; }
+/* Desktop: ảnh phóng to cao gần hết màn hình (chừa chỗ cho số thứ tự + dải ảnh nhỏ bên dưới) */
+@media (min-width: 850px) {
+  .lb-figure { width: min(86vw, 1200px); }
+  .lb-stage { height: calc(100vh - 150px); }
+}
 @media (max-width: 549px) {
   .lb-nav { width: 36px; height: 52px; }
   .lb-figure { width: 100vw; }
