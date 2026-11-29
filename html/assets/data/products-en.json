@@ -1,5 +1,17 @@
 [
  {
+  "slug": "explora-2",
+  "name": "EXPLORA 2",
+  "sku": "DL10080",
+  "size": "80L x 11W x 25H (cm)",
+  "price": "Contact us",
+  "priceNum": null,
+  "category": "Modern Yachts",
+  "categorySlug": "modern-yachts",
+  "thumb": "assets/uploads/sp/explora-2/g01.jpg",
+  "cartSlug": "explora-2"
+ },
+ {
   "slug": "sturn",
   "name": "SATURN",
   "sku": "CH00101",

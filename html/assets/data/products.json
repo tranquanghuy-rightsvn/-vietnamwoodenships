@@ -1,5 +1,16 @@
 [
  {
+  "slug": "explora-2",
+  "name": "EXPLORA 2",
+  "sku": "DL10080",
+  "size": "80L x 11W x 25H (cm)",
+  "price": "Liên hệ",
+  "priceNum": null,
+  "category": "Du Thuyền Hiện Đại",
+  "categorySlug": "du-thuyen-hien-dai",
+  "thumb": "assets/uploads/sp/explora-2/g01.jpg"
+ },
+ {
   "slug": "sturn",
   "name": "SATURN",
   "sku": "CH00101",
