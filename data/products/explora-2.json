@@ -25,8 +25,8 @@
   "/assets/uploads/sp/explora-2/g12.jpg",
   "/assets/uploads/sp/explora-2/g13.jpg"
  ],
- "introVi": "<figure><br>\n<figure><img title=\"EXPLORA 2\" src=\"/assets/uploads/sp/explora-2/c02.jpg\" alt=\"EXPLORA 2\"></figure>\n</figure>",
+ "introVi": "<figure><br>\n<figure><img title=\"EXPLORA 2\" src=\"/assets/uploads/sp/explora-2/c02.jpg\" alt=\"EXPLORA 2\"></figure>\n<p>&nbsp;</p>\n</figure>",
  "introEn": "<figure><img title=\"EXPLORA 2\" src=\"/assets/uploads/sp/explora-2/c03.jpg\" alt=\"EXPLORA 2\"></figure>",
  "status": "published",
- "updatedAt": "2026-11-29T04:26:11Z"
+ "updatedAt": "2026-11-29T04:28:09Z"
 }
