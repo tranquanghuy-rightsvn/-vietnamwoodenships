@@ -1,5 +1,19 @@
 [
  {
+  "slug": "explora-2",
+  "slugEn": "explora-2",
+  "sku": "DL10080",
+  "cat": "du-thuyen-hien-dai",
+  "nameVi": "EXPLORA 2",
+  "nameEn": "EXPLORA 2",
+  "size": "80L x 11W x 25H (cm)",
+  "price": null,
+  "image": "/assets/uploads/sp/explora-2/g01.jpg",
+  "image2": "/assets/uploads/sp/explora-2/g02.jpg",
+  "status": "published",
+  "updatedAt": "2026-11-29T04:26:11Z"
+ },
+ {
   "slug": "sturn",
   "slugEn": "sturn",
   "sku": "CH00101",
