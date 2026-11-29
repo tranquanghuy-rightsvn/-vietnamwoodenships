@@ -1,0 +1,32 @@
+{
+ "slug": "explora-2",
+ "slugEn": "explora-2",
+ "sku": "DL10080",
+ "cat": "du-thuyen-hien-dai",
+ "nameVi": "EXPLORA 2",
+ "nameEn": "EXPLORA 2",
+ "size": "80L x 11W x 25H (cm)",
+ "price": null,
+ "priceNoteVi": "",
+ "priceNoteEn": "",
+ "metaVi": "EXPLORA 2 Wooden Ships Model",
+ "metaEn": "EXPLORA 2 Wooden Ships Model",
+ "images": [
+  "/assets/uploads/sp/explora-2/g01.jpg",
+  "/assets/uploads/sp/explora-2/g02.jpg",
+  "/assets/uploads/sp/explora-2/g03.jpg",
+  "/assets/uploads/sp/explora-2/g04.jpg",
+  "/assets/uploads/sp/explora-2/g05.jpg",
+  "/assets/uploads/sp/explora-2/g06.jpg",
+  "/assets/uploads/sp/explora-2/g07.jpg",
+  "/assets/uploads/sp/explora-2/g08.jpg",
+  "/assets/uploads/sp/explora-2/g09.jpg",
+  "/assets/uploads/sp/explora-2/g10.jpg",
+  "/assets/uploads/sp/explora-2/g12.jpg",
+  "/assets/uploads/sp/explora-2/g13.jpg"
+ ],
+ "introVi": "<figure><br>\n<figure><img title=\"EXPLORA 2\" src=\"/assets/uploads/sp/explora-2/c02.jpg\" alt=\"EXPLORA 2\"></figure>\n</figure>",
+ "introEn": "<figure><img title=\"EXPLORA 2\" src=\"/assets/uploads/sp/explora-2/c03.jpg\" alt=\"EXPLORA 2\"></figure>",
+ "status": "published",
+ "updatedAt": "2026-11-29T04:26:11Z"
+}
